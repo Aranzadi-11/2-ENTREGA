@@ -21,21 +21,35 @@ namespace _2ENTREGA
 
             if (db.Login(erabiltzailea, pasahitza))
             {
-                MessageBox.Show("Ondo sartu zara!", "Arrakasta", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                saiakerak = 0; 
+                MessageBox.Show("Ongi etorri!", "Arrakasta", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                // Abre la ventana de selección de tabla
+                TaulaAukeraketa taulaAuk = new TaulaAukeraketa();
+                taulaAuk.Show();
+
+                // Oculta y cierra el login
+                this.Hide();
             }
             else
             {
                 saiakerak++;
                 if (saiakerak < 3)
                 {
-                    MessageBox.Show($"Erabiltzaile edo pasahitza okerra! ({saiakerak}/3) Saiatu berriro.",
-                                    "Errorea", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        $"Erabiltzaile edo pasahitza okerra! ({saiakerak}/3) Saiatu berriro.",
+                        "Errorea",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error
+                    );
                 }
                 else
                 {
-                    MessageBox.Show("Hiru saiakera oker! Programa itxi egingo da.",
-                                    "Errorea", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(
+                        "Hiru saiakera oker! Programa itxiko da.",
+                        "Errorea",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error
+                    );
                     Application.Exit();
                 }
             }
