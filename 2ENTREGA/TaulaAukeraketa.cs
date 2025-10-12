@@ -3,22 +3,28 @@ using System.Windows.Forms;
 
 namespace _2ENTREGA
 {
-    public partial class TaulaAukeraketa : Form
+    public partial class taulaAukeraketa : Form
     {
-        public TaulaAukeraketa()
+        public taulaAukeraketa()
         {
             InitializeComponent();
         }
 
         private void btnLangileak_Click(object sender, EventArgs e)
         {
-            LangileKudeaketa lk = new LangileKudeaketa();
-            lk.ShowDialog();
+            langileKudeaketa f = new langileKudeaketa();
+            f.ShowDialog();
         }
 
         private void btnErabiltzaileak_Click(object sender, EventArgs e)
         {
-            ErabiltzaileKudeaketa ek = new ErabiltzaileKudeaketa();
-            ek.ShowDialog();
+            erabiltzaileKudeaketa f = new erabiltzaileKudeaketa();
+            f.ShowDialog();
+        }
+
+        private void btnItxi_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
+}

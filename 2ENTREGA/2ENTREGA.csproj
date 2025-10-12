@@ -99,36 +99,70 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="DatabaseConnection.cs" />
-    <Compile Include="GehituEditatuLangileaForm.cs">
+    <Compile Include="EditatuErabiltzaileForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="GehituEditatuLangileaForm.Designer.cs">
-      <DependentUpon>GehituEditatuLangileaForm.cs</DependentUpon>
+    <Compile Include="EditatuErabiltzaileForm.Designer.cs">
+      <DependentUpon>EditatuErabiltzaileForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="LangileKudeaketa.cs">
+    <Compile Include="EditatuLangileForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="LangileKudeaketa.Designer.cs">
-      <DependentUpon>LangileKudeaketa.cs</DependentUpon>
+    <Compile Include="EditatuLangileForm.Designer.cs">
+      <DependentUpon>EditatuLangileForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="TaulaAukeraketa.cs">
+    <Compile Include="erabiltzaileKudeaketa.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="TaulaAukeraketa.Designer.cs">
-      <DependentUpon>TaulaAukeraketa.cs</DependentUpon>
+    <Compile Include="erabiltzaileKudeaketa.Designer.cs">
+      <DependentUpon>erabiltzaileKudeaketa.cs</DependentUpon>
     </Compile>
-    <Compile Include="Langilea.cs" />
+    <Compile Include="GehituErabiltzaileForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GehituErabiltzaileForm.Designer.cs">
+      <DependentUpon>GehituErabiltzaileForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GehituLangileForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GehituLangileForm.Designer.cs">
+      <DependentUpon>GehituLangileForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="langileKudeaketa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="langileKudeaketa.Designer.cs">
+      <DependentUpon>langileKudeaketa.cs</DependentUpon>
+    </Compile>
     <Compile Include="Login.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Login.Designer.cs">
       <DependentUpon>Login.cs</DependentUpon>
     </Compile>
+    <Compile Include="loginErregistroa.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="LangileKudeaketa.resx">
-      <DependentUpon>LangileKudeaketa.cs</DependentUpon>
-    </EmbeddedResource>
+    <Compile Include="SQLKontsultak.cs" />
+    <Compile Include="taulaAukeraketa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="taulaAukeraketa.Designer.cs">
+      <DependentUpon>taulaAukeraketa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ZaborOntziaErabiltzaileak.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ZaborOntziaErabiltzaileak.Designer.cs">
+      <DependentUpon>ZaborOntziaErabiltzaileak.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ZaborOntziaLangileak.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ZaborOntziaLangileak.Designer.cs">
+      <DependentUpon>ZaborOntziaLangileak.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>

@@ -41,4 +41,3 @@ C:\Users\aranz\source\repos\2ENTREGA\2ENTREGA\obj\Debug\2ENTREGA.csproj.Up2Date
 C:\Users\aranz\source\repos\2ENTREGA\2ENTREGA\obj\Debug\2ENTREGA.exe
 C:\Users\aranz\source\repos\2ENTREGA\2ENTREGA\obj\Debug\2ENTREGA.pdb
 C:\Users\aranz\source\repos\2ENTREGA\2ENTREGA\obj\Debug\2ENTREGA.exe.config
-C:\Users\aranz\source\repos\2ENTREGA\2ENTREGA\obj\Debug\_2ENTREGA.LangileKudeaketa.resources

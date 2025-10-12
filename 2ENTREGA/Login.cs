@@ -5,52 +5,39 @@ namespace _2ENTREGA
 {
     public partial class Login : Form
     {
-        private DatabaseConnection db;
-        private int saiakerak = 0;
+        SQLKontsultak sql = new SQLKontsultak();
+        int saiakerak = 0;
 
         public Login()
         {
             InitializeComponent();
-            db = new DatabaseConnection();
         }
 
-        private void btnLogin_Click(object sender, EventArgs e)
+        private void btnSaioaHasi_Click(object sender, EventArgs e)
         {
-            string erabiltzailea = txtErabiltzailea.Text.Trim();
-            string pasahitza = txtPasahitza.Text.Trim();
+            string erabiltzailea = txtErabiltzailea.Text;
+            string pasahitza = txtPasahitza.Text;
 
-            if (db.Login(erabiltzailea, pasahitza))
+            if (sql.CheckLogin(erabiltzailea, pasahitza))
             {
-                MessageBox.Show("Ongi etorri!", "Arrakasta", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                loginErregistroa.ErregistroaGorde(erabiltzailea);
 
-                // Abre la ventana de selección de tabla
-                TaulaAukeraketa taulaAuk = new TaulaAukeraketa();
-                taulaAuk.Show();
-
-                // Oculta y cierra el login
                 this.Hide();
+                taulaAukeraketa taulaForm = new taulaAukeraketa();
+                taulaForm.ShowDialog();
+                this.Close();
             }
             else
             {
                 saiakerak++;
-                if (saiakerak < 3)
+                if (saiakerak >= 3)
                 {
-                    MessageBox.Show(
-                        $"Erabiltzaile edo pasahitza okerra! ({saiakerak}/3) Saiatu berriro.",
-                        "Errorea",
-                        MessageBoxButtons.OK,
-                        MessageBoxIcon.Error
-                    );
+                    MessageBox.Show("Erabiltzailea edo pasahitza ez dira zuzenak. Saiakerak agortu dira. Programa itxiko da.", "Errorea", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    Application.Exit();
                 }
                 else
                 {
-                    MessageBox.Show(
-                        "Hiru saiakera oker! Programa itxiko da.",
-                        "Errorea",
-                        MessageBoxButtons.OK,
-                        MessageBoxIcon.Error
-                    );
-                    Application.Exit();
+                    MessageBox.Show($"Erabiltzailea edo pasahitza ez dira zuzenak. {3 - saiakerak} saiakera geratzen dira.", "Errorea", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 }
             }
         }

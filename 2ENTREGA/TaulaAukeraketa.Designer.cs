@@ -1,44 +1,47 @@
-﻿using System;
-using System.Data;
-using System.Windows.Forms;
-using MySql.Data.MySqlClient;
-
-namespace _2ENTREGA
+﻿namespace _2ENTREGA
 {
-    partial class TaulaAukeraketa
+    partial class taulaAukeraketa
     {
         private System.ComponentModel.IContainer components = null;
-        private Button btnLangileak;
-        private Button btnErabiltzaileak;
-        protected override void Dispose(bool disposing)
-        {
-            if (disposing && (components != null)) components.Dispose();
-            base.Dispose(disposing);
-        }
+        private System.Windows.Forms.Button btnLangileak;
+        private System.Windows.Forms.Button btnErabiltzaileak;
+        private System.Windows.Forms.Button btnItxi;
 
         private void InitializeComponent()
         {
             this.btnLangileak = new System.Windows.Forms.Button();
             this.btnErabiltzaileak = new System.Windows.Forms.Button();
+            this.btnItxi = new System.Windows.Forms.Button();
             this.SuspendLayout();
+
             // btnLangileak
             this.btnLangileak.Location = new System.Drawing.Point(50, 30);
             this.btnLangileak.Name = "btnLangileak";
-            this.btnLangileak.Size = new System.Drawing.Size(200, 50);
-            this.btnLangileak.Text = "Langileak editatu";
-            this.btnLangileak.Click += new EventHandler(this.btnLangileak_Click);
+            this.btnLangileak.Size = new System.Drawing.Size(180, 40);
+            this.btnLangileak.Text = "Langileak kudeatu";
+            this.btnLangileak.Click += new System.EventHandler(this.btnLangileak_Click);
+
             // btnErabiltzaileak
-            this.btnErabiltzaileak.Location = new System.Drawing.Point(50, 100);
+            this.btnErabiltzaileak.Location = new System.Drawing.Point(50, 80);
             this.btnErabiltzaileak.Name = "btnErabiltzaileak";
-            this.btnErabiltzaileak.Size = new System.Drawing.Size(200, 50);
-            this.btnErabiltzaileak.Text = "Erabiltzaileak editatu";
-            this.btnErabiltzaileak.Click += new EventHandler(this.btnErabiltzaileak_Click);
-            // TaulaAukeraketa
-            this.ClientSize = new System.Drawing.Size(300, 200);
+            this.btnErabiltzaileak.Size = new System.Drawing.Size(180, 40);
+            this.btnErabiltzaileak.Text = "Erabiltzaileak kudeatu";
+            this.btnErabiltzaileak.Click += new System.EventHandler(this.btnErabiltzaileak_Click);
+
+            // btnItxi
+            this.btnItxi.Location = new System.Drawing.Point(50, 130);
+            this.btnItxi.Name = "btnItxi";
+            this.btnItxi.Size = new System.Drawing.Size(180, 35);
+            this.btnItxi.Text = "Itxi";
+            this.btnItxi.Click += new System.EventHandler(this.btnItxi_Click);
+
+            // taulaKudeaketa
+            this.ClientSize = new System.Drawing.Size(280, 190);
             this.Controls.Add(this.btnLangileak);
             this.Controls.Add(this.btnErabiltzaileak);
-            this.Name = "TaulaAukeraketa";
-            this.Text = "Aukeratu taula";
+            this.Controls.Add(this.btnItxi);
+            this.Name = "taulaKudeaketa";
+            this.Text = "Taula Aukeraketa";
             this.ResumeLayout(false);
         }
     }
